@@ -20,6 +20,7 @@ So, while we use `<img>` tag this does not happen and images are not obtained in
 <img  width="90%" alt="ImgFlip" src="{{ site.baseurl }}/assets/images/mlogs/AI/imgFlip.jpg">
 </p>
 ```
+If we use width, it automatically sets the height without affecting the aspect-ratio, so there is no need to give height separately.
 + One more important thing is that, if you use the Jekyll syntax for images check the color highlighting in the vscode. If suppose you have inserted two images 
 ``` markdown
 ![ImgFlip]({{ site.baseurl }}/assets/images/mlogs/AI/meme1.jpg)

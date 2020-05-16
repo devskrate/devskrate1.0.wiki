@@ -4,7 +4,7 @@ Generally we use the following way for inserting images
 ``` markdown
 ![ImgFlip]({{ site.baseurl }}/assets/images/mlogs/AI/imgFlip.jpg)
 ```
-But when we try to set the size and some custom css, it becomes difficult, so for this we generally use the <img> tag.
+But when we try to set the size and some custom css, it becomes difficult, so for this we generally use the `<img>` tag.
 
 But here comes the problem with Instant View. Generally if we use **MD** for the image, jekyll converts it into the following code.
 ``` html
@@ -12,9 +12,9 @@ But here comes the problem with Instant View. Generally if we use **MD** for the
 <img  alt="ImgFlip" src="{{ site.baseurl }}/assets/images/mlogs/AI/imgFlip.jpg">
 </p>
 ```
-So, while we use <img> tag this does not happen and images are not obtained in the desired way.
+So, while we use `<img>` tag this does not happen and images are not obtained in the desired way.
 
-**Use the below syntax for the custom css for inserting an Image..*
+**Use the below syntax for the custom css for inserting an Image..**
 ``` html
 <p align= "center">
 <img  width="90%" alt="ImgFlip" src="{{ site.baseurl }}/assets/images/mlogs/AI/imgFlip.jpg">
@@ -36,24 +36,24 @@ vscode highlights the alt text for images. If anything goes wrong it will not hi
 ## Tables:
 ``` markdown
 {:class="table table-bordered dark"}
-|Name            | Specifications                                                            |
-| -----------    | ------------------------------------------------------------------------  |
-|Processor       | The Processor name                                                        |
-|Rear Camera     | Quad Cameras                                                              |
-|Front Camera    | 32 MP                                                                          |
-|Display         | 6.67 inches                                                               |
-|Connectivity    | 5G, WIFI 6                                                                |
-|Battery         | 4700mAH                                                                   |
-|Fingerprint     | In-Display Fingerprint Sensor                                             |
-|Charging        | Type-C cable                                                              |
+|Name            | Specifications                                 |
+| -----------    | -----------------------------------------------|
+|Processor       | The Processor name                             |
+|Rear Camera     | Quad Cameras                                   |
+|Front Camera    | 32 MP                                          |
+|Display         | 6.67 inches                                    |
+|Connectivity    | 5G, WIFI 6                                     |
+|Battery         | 4700mAH                                        |
+|Fingerprint     | In-Display Fingerprint Sensor                  |
+|Charging        | Type-C cable                                   |
 ```
 - The syntax is given for reference for creating a table.
 There is no need for opening and closing of the `|` correctly and evenly, the table will be generated if they are not even.
 Eg:
 ``` markdown
 {:class="table table-bordered dark"}
-|Name            | Specifications                                                            |
-| -----------    | ------------------------------------------------------------------------  |
+|Name            | Specifications                          |
+| -----------    | ----------------------------------------|
 |Processor       | The Processor name|
 |Rear Camera     | Quad Cameras|
 |Front Camera    | 32MP|

@@ -9,7 +9,7 @@ The tables declaration, custom css and etc are mentioned there.
 
 ### Banner Image:
 The banner image should not contain our logo, but it can have our Website name at the bottom o the image. It should also should not have a line at bottom like for instagram posts.
-Dimensions of Banner - 560x315 px
-Font - League spartan
-Color code - #2a98f2
++ Dimensions of Banner - 560x315 px
++ Font - League spartan
++ Color code - #2a98f2
            - #64c0ff
